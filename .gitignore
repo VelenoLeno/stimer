@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+vendor/
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.hf_token
+.mistral_key
